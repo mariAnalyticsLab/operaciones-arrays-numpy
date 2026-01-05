@@ -54,7 +54,7 @@ Notebook que contiene:
 - El notebook está diseñado con fines educativos.
 - El notebook fue utilizado como práctica personal.
 - No requiere grandes volúmenes de datos.
-- 
-📄 Licencia
+  
+## 📄 Licencia
 
 Este proyecto se distribuye bajo la licencia MIT, permitiendo su uso, modificación y distribución con fines educativos y de aprendizaje.
